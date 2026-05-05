@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+
+    <!-- Walking person icon (simplified) -->
+    <!-- Head -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M56,30m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Body -->
+    <path
+        android:fillColor="#0F172A"
+        android:strokeWidth="0"
+        android:pathData="M54,36 L54,52 M54,42 L46,48 M54,42 L62,48 M54,52 L47,64 M54,52 L61,64"
+        android:strokeColor="#0F172A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Body strokes as filled paths for better rendering -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M52.5,36 L55.5,36 L55.5,52 L52.5,52 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M46,46.5 L47,49.5 L55,43.5 L54,40.5 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M53,40.5 L54,43.5 L63,49.5 L62,46.5 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M45.5,63 L48.5,65 L55.5,53 L52.5,51 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M52.5,51 L55.5,53 L62.5,65 L59.5,63 Z" />
+</vector>
