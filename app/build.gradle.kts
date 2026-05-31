@@ -5,16 +5,15 @@ plugins {
 }
 
 android {
-    namespace = "com.grindcred.steps"
+    namespace = "com.grindcred.step"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.grindcred.steps"
+        applicationId = "com.grindcred.step"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
-
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -22,6 +21,11 @@ android {
         release {
             isMinifyEnabled = true          // ✅ Enable R8 (minify)
             isShrinkResources = true        // ✅ (Recommended) shrink unused resources
+
+            // Generate native debug symbols for Google Play Console
+            ndk {
+                debugSymbolLevel = "FULL"
+            }
 
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
